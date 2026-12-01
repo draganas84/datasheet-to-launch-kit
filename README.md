@@ -37,10 +37,13 @@ The model writes; scripts verify. Nothing reaches `output/final/` with an unreso
 
 ## The kit
 
+**[View the live landing page](https://draganas84.github.io/datasheet-to-launch-kit/output/final/landing-page.html)**
+(hover a page citation to see the datasheet quote behind it).
+
 | Asset | Draft with fact IDs | Final with page citations |
 |---|---|---|
 | Positioning and messaging | [drafts/positioning.md](output/drafts/positioning.md) | [final/positioning.md](output/final/positioning.md) |
-| Landing page | [drafts/landing-page.html](output/drafts/landing-page.html) | [final/landing-page.html](output/final/landing-page.html) |
+| Landing page | [drafts/landing-page.html](output/drafts/landing-page.html) | [live page](https://draganas84.github.io/datasheet-to-launch-kit/output/final/landing-page.html) |
 | Sales one-pager | [drafts/one-pager.html](output/drafts/one-pager.html) | [final/one-pager.pdf](output/final/one-pager.pdf) |
 | LinkedIn posts | [drafts/linkedin-posts.md](output/drafts/linkedin-posts.md) | [final/linkedin-posts.md](output/final/linkedin-posts.md) |
 
