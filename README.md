@@ -48,7 +48,7 @@ Source: [input/AR60-datasheet.pdf](input/AR60-datasheet.pdf). Facts: [work/facts
 
 ## Does the checker work?
 
-`tests/seeded_errors.md` plants eight mistakes a marketing draft typically makes. `tests/run_tests.py`
+`tests/seeded_errors.md` plants nine mistakes a marketing draft typically makes. `tests/run_tests.py`
 confirms each one is caught and the real drafts pass:
 
 | Planted error | Caught by |
@@ -61,6 +61,7 @@ confirms each one is caught and the real drafts pass:
 | "Up to 12 m" (datasheet says 8 m) | CLAIM-02 wrong number |
 | "The best occupancy sensor" | CLAIM-07 superlative flag |
 | A citation to a fact that doesn't exist | CLAIM-03 unknown fact |
+| An em dash | CLAIM-06 house style |
 
 ## What went wrong while building it
 

@@ -18,6 +18,7 @@ EXPECTED = {  # sentence start -> rules that must fire
     "Detects people up to 12 m": {"CLAIM-02"},
     "The best occupancy sensor": {"CLAIM-07"},
     "The AR60 works with any BMS": {"CLAIM-03"},
+    "The AR60 sees people who sit still": {"CLAIM-06"},
 }
 
 

@@ -11,3 +11,4 @@ Runs on 2 W of power.
 Detects people up to 12 m away [F07].
 The best occupancy sensor on the market.
 The AR60 works with any BMS [F99].
+The AR60 sees people who sit still — even while they read.
