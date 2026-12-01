@@ -37,17 +37,17 @@ The model writes; scripts verify. Nothing reaches `output/final/` with an unreso
 
 ## The kit
 
-**[View the live landing page](https://draganas84.github.io/datasheet-to-launch-kit/output/final/landing-page.html)**
-(hover a page citation to see the datasheet quote behind it).
+View every asset live (hover a page citation to see the datasheet quote behind it):
 
-| Asset | Draft with fact IDs | Final with page citations |
+| Asset | Live | Draft with fact IDs |
 |---|---|---|
-| Positioning and messaging | [drafts/positioning.md](output/drafts/positioning.md) | [final/positioning.md](output/final/positioning.md) |
-| Landing page | [drafts/landing-page.html](output/drafts/landing-page.html) | [live page](https://draganas84.github.io/datasheet-to-launch-kit/output/final/landing-page.html) |
-| Sales one-pager | [drafts/one-pager.html](output/drafts/one-pager.html) | [final/one-pager.pdf](output/final/one-pager.pdf) |
-| LinkedIn posts | [drafts/linkedin-posts.md](output/drafts/linkedin-posts.md) | [final/linkedin-posts.md](output/final/linkedin-posts.md) |
+| Source datasheet | [AR60-datasheet.pdf](https://draganas84.github.io/datasheet-to-launch-kit/input/AR60-datasheet.pdf) | |
+| Positioning and messaging | [positioning](https://draganas84.github.io/datasheet-to-launch-kit/output/final/positioning.html) | [drafts/positioning.md](output/drafts/positioning.md) |
+| Landing page | [landing page](https://draganas84.github.io/datasheet-to-launch-kit/output/final/landing-page.html) | [drafts/landing-page.html](output/drafts/landing-page.html) |
+| Sales one-pager | [web](https://draganas84.github.io/datasheet-to-launch-kit/output/final/one-pager.html) · [PDF](https://draganas84.github.io/datasheet-to-launch-kit/output/final/one-pager.pdf) | [drafts/one-pager.html](output/drafts/one-pager.html) |
+| LinkedIn posts | [posts](https://draganas84.github.io/datasheet-to-launch-kit/output/final/linkedin-posts.html) | [drafts/linkedin-posts.md](output/drafts/linkedin-posts.md) |
 
-Source: [input/AR60-datasheet.pdf](input/AR60-datasheet.pdf). Facts: [work/facts.json](work/facts.json).
+Verified facts: [work/facts.json](work/facts.json).
 
 ## Does the checker work?
 
