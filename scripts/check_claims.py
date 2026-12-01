@@ -99,7 +99,7 @@ def check(path, facts):
                 if re.search(pat, bare, re.IGNORECASE):
                     add("CLAIM-05", "hard_fail", f"Contradicts {f['id']} ({f['claim']}).")
                     break
-        if "—" in s:
+        if "\u2014" in s:
             add("CLAIM-06", "hard_fail", "Em dash.")
         for w in SUPERLATIVES:
             if re.search(rf"\b{re.escape(w)}\b", low):
