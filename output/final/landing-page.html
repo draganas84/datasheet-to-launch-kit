@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AR60 Presence Radar | Acme Sensing</title>
+<style>
+:root{--ink:#0f2a44;--acc:#e2611b;--mut:#5b6773;--bg:#f6f4ef;--line:#d9dee5}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{background:var(--ink);color:#fff;padding:64px 0 72px}
+.eyebrow{color:var(--acc);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px;margin:0 0 10px}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.1;margin:0 0 16px;max-width:720px}
+.lead{font-size:19px;max-width:640px;color:#d7dee7;margin:0 0 28px}
+.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:6px}
+.btn.ghost{background:transparent;border:1.5px solid #fff;margin-left:10px}
+section{padding:56px 0}section.alt{background:var(--bg)}
+h2{font-size:28px;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px}
+.card h3{margin:0 0 8px;font-size:19px}.card p{margin:0;color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:15px}td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}td:first-child{font-weight:600;width:42%}
+details{border-bottom:1px solid var(--line);padding:14px 0}summary{font-weight:700;cursor:pointer}details p{margin:8px 0 0;color:var(--mut)}
+.cta{background:var(--ink);color:#fff;text-align:center}.cta p{color:#d7dee7;max-width:560px;margin:0 auto 24px}
+sup.cite{font-size:11px;margin-left:2px}sup.cite a{color:var(--acc);text-decoration:none}
+.sources{padding:32px 0}
+.sources{font-size:13px;color:var(--mut)}.sources li{margin:0 0 4px}
+footer{padding:24px 0;font-size:13px;color:var(--mut)}
+</style></head><body>
+
+<header><div class="wrap">
+<p class="eyebrow">AR60 Presence Radar</p>
+<h1>Occupancy data that doesn't switch off when people sit still</h1>
+<p class="lead">The AR60 is a 60 GHz radar sensor that detects people from movement as small as breathing<sup class="cite"><a href="#src-F01" title="60 GHz mmWave sensor for presence detection and people counting | measures movement as small as breathing, so it reports a person as present even when a PIR sensor would time out">p. 1</a></sup>. It counts people and reports where they are, without a camera<sup class="cite"><a href="#src-F04" title="processes all radar data on board and outputs only presence state, people count, and target positions | It has no camera and creates no images, so it can be used in spaces where cameras are not acceptable, such as meeting rooms, hotel rooms, and washrooms">p. 1</a></sup>.</p>
+<a class="btn" href="#evk">Order the Evaluation Kit</a><a class="btn ghost" href="#specs">See Specifications</a>
+</div></header>
+
+<section><div class="wrap">
+<h2>Why radar instead of PIR or cameras</h2>
+<div class="grid">
+<div class="card"><h3>Sees people who sit still</h3><p>A seated person is detected from breathing alone, up to 5 m away<sup class="cite"><a href="#src-F07" title="Presence range up to 8 m for a moving person and up to 5 m for a stationary person">p. 1</a></sup>. Lights and HVAC stay on while people work.</p></div>
+<div class="card"><h3>No images, ever</h3><p>All radar data is processed on the sensor<sup class="cite"><a href="#src-F04" title="processes all radar data on board and outputs only presence state, people count, and target positions">p. 1</a></sup>. It has no camera and does not identify individuals<sup class="cite"><a href="#src-F05" title="It has no camera and creates no images, so it can be used in spaces where cameras are not acceptable, such as meeting rooms, hotel rooms, and washrooms | The sensor does not identify individuals.">p. 1, 3</a></sup>.</p></div>
+<div class="card"><h3>Counts, not just presence</h3><p>Counts up to 8 people in a 6 × 6 m zone<sup class="cite"><a href="#src-F06" title="Counts up to 8 people in a detection zone of up to 6 × 6 m">p. 1</a></sup>, with 95 % accuracy for up to 5 people in internal tests<sup class="cite"><a href="#src-F28" title="People counting accuracy 95 % Up to 5 people in the zone, internal tests">p. 3</a></sup>.</p></div>
+</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Where it fits</h2>
+<div class="grid">
+<div class="card"><h3>Smart offices</h3><p>Meeting room and desk occupancy<sup class="cite"><a href="#src-F12" title="Smart offices: meeting room and desk occupancy Building automation: occupancy-based lighting and HVAC control Hospitality: room occupancy for energy saving and housekeeping Retail: people counting and dwell zones Elderly care: presence monitoring without cameras">p. 1</a></sup>.</p></div>
+<div class="card"><h3>Building automation</h3><p>Occupancy-based lighting and HVAC control<sup class="cite"><a href="#src-F12" title="Smart offices: meeting room and desk occupancy Building automation: occupancy-based lighting and HVAC control Hospitality: room occupancy for energy saving and housekeeping Retail: people counting and dwell zones Elderly care: presence monitoring without cameras">p. 1</a></sup>.</p></div>
+<div class="card"><h3>Hotels</h3><p>Room occupancy for energy saving and housekeeping<sup class="cite"><a href="#src-F12" title="Smart offices: meeting room and desk occupancy Building automation: occupancy-based lighting and HVAC control Hospitality: room occupancy for energy saving and housekeeping Retail: people counting and dwell zones Elderly care: presence monitoring without cameras">p. 1</a></sup>.</p></div>
+</div>
+</div></section>
+
+<section id="specs"><div class="wrap">
+<h2>Key specifications</h2>
+<table>
+<tr><td>Frequency band</td><td>57 to 64 GHz<sup class="cite"><a href="#src-F15" title="Frequency band 57 to 64 GHz FMCW">p. 2</a></sup></td></tr>
+<tr><td>Presence range</td><td>Up to 8 m moving, up to 5 m stationary<sup class="cite"><a href="#src-F07" title="Presence range up to 8 m for a moving person and up to 5 m for a stationary person">p. 1</a></sup></td></tr>
+<tr><td>People counting</td><td>Up to 8 people in a 6 × 6 m zone<sup class="cite"><a href="#src-F06" title="Counts up to 8 people in a detection zone of up to 6 × 6 m">p. 1</a></sup></td></tr>
+<tr><td>Field of view</td><td>120° azimuth, 80° elevation<sup class="cite"><a href="#src-F08" title="Wide field of view: 120° azimuth and 80° elevation">p. 1</a></sup></td></tr>
+<tr><td>Range resolution</td><td>3.75 cm<sup class="cite"><a href="#src-F16" title="Range resolution 3.75 cm At 4 GHz bandwidth">p. 2</a></sup></td></tr>
+<tr><td>Interfaces</td><td>RS-485 with Modbus RTU, UART, Bluetooth Low Energy 5.2<sup class="cite"><a href="#src-F10" title="Interfaces: UART, RS-485 with Modbus RTU, and Bluetooth Low Energy 5.2">p. 1</a></sup></td></tr>
+<tr><td>Supply</td><td>9 to 30 V DC<sup class="cite"><a href="#src-F19" title="Supply voltage 9 12 30 V DC">p. 2</a></sup></td></tr>
+<tr><td>Power consumption</td><td>0.9 W typical<sup class="cite"><a href="#src-F11" title="Typical power consumption of 0.9 W">p. 1</a></sup></td></tr>
+<tr><td>Operating temperature</td><td>-20 to +60 °C, indoor use<sup class="cite"><a href="#src-F24" title="Operating temperature -20 to +60 °C | The AR60 is designed for indoor use. It is not suitable for outdoor installation or for areas with condensation.">p. 2</a></sup></td></tr>
+<tr><td>Mounting</td><td>Ceiling at 2.5 to 4 m<sup class="cite"><a href="#src-F32" title="AR60-C, ceiling 2.5 to 4 m Up to 6 × 6 m at 3 m height">p. 3</a></sup> or wall at 1.5 to 2.2 m<sup class="cite"><a href="#src-F33" title="AR60-W, wall 1.5 to 2.2 m Up to 8 m in front of the sensor">p. 3</a></sup></td></tr>
+<tr><td>Compliance</td><td>CE and RoHS. FCC Part 15 pending, expected Q2 2027<sup class="cite"><a href="#src-F38" title="CE (Radio Equipment Directive 2014/53/EU) Compliant RoHS 2011/65/EU Compliant | FCC Part 15 Certification pending; expected Q2 2027">p. 4</a></sup></td></tr>
+</table>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Questions from integrators</h2>
+<details><summary>How does it connect to a building management system?</summary><p>Over RS-485 with Modbus RTU, with up to 32 devices on one bus<sup class="cite"><a href="#src-F21" title="RS-485 Modbus RTU, 9,600 to 115,200 baud, up to 32 devices per bus">p. 2</a></sup>. A presence output is also available for simple wiring<sup class="cite"><a href="#src-F23" title="Digital output 1 open-drain presence output, maximum 30 V and 100 mA">p. 2</a></sup>.</p></details>
+<details><summary>Will fans or curtains cause false presence?</summary><p>They can. Set exclusion zones to mask them<sup class="cite"><a href="#src-F35" title="Rotating fans, moving curtains, and vibrating machines can cause false presence. Use exclusion zones to mask them.">p. 3</a></sup>.</p></details>
+<details><summary>Can it be mounted behind a ceiling panel?</summary><p>Not behind metal or metallized glass. Plastic or plasterboard covers up to 10 mm thick can work after testing<sup class="cite"><a href="#src-F34" title="Do not mount the sensor behind metal or metallized glass. Plastic and plasterboard covers up to 10 mm thick are possible after testing.">p. 3</a></sup>.</p></details>
+<details><summary>How fast does it detect someone entering?</summary><p>In under 1 s<sup class="cite"><a href="#src-F30" title="Presence detection latency &lt; 1 s Person entering the zone">p. 3</a></sup>. It waits 30 s by default before reporting a zone as empty, and this time can be set from 5 to 600 s<sup class="cite"><a href="#src-F31" title="Absence confirmation time 30 s Default; configurable from 5 to 600 s">p. 3</a></sup>.</p></details>
+</div></section>
+
+<section class="cta" id="evk"><div class="wrap">
+<h2>Test it in your building</h2>
+<p>The AR60-EVK evaluation kit includes a ceiling sensor, a USB-to-RS-485 adapter, a 12 V power supply, and the AR60 Studio software<sup class="cite"><a href="#src-F13" title="AR60-EVK Evaluation kit: AR60-C sensor, USB-to-RS-485 adapter, 12 V power supply, and AR60 Studio PC software">p. 1</a></sup>.</p>
+<a class="btn" href="#evk">Order the Evaluation Kit</a>
+</div></section>
+
+<footer><div class="wrap">Acme Sensing and the AR60 are fictional, created for a portfolio demo.</div></footer>
+<section class="sources"><div class="wrap"><p><b>Sources:</b> DS-AR60 Revision 1.2</p><ol><li id="src-F01">F01, page 1: &ldquo;60 GHz mmWave sensor for presence detection and people counting&rdquo;</li><li id="src-F03">F03, page 1: &ldquo;measures movement as small as breathing, so it reports a person as present even when a PIR sensor would time out&rdquo;</li><li id="src-F04">F04, page 1: &ldquo;processes all radar data on board and outputs only presence state, people count, and target positions&rdquo;</li><li id="src-F05">F05, page 1: &ldquo;It has no camera and creates no images, so it can be used in spaces where cameras are not acceptable, such as meeting rooms, hotel rooms, and washrooms&rdquo;</li><li id="src-F06">F06, page 1: &ldquo;Counts up to 8 people in a detection zone of up to 6 × 6 m&rdquo;</li><li id="src-F07">F07, page 1: &ldquo;Presence range up to 8 m for a moving person and up to 5 m for a stationary person&rdquo;</li><li id="src-F08">F08, page 1: &ldquo;Wide field of view: 120° azimuth and 80° elevation&rdquo;</li><li id="src-F10">F10, page 1: &ldquo;Interfaces: UART, RS-485 with Modbus RTU, and Bluetooth Low Energy 5.2&rdquo;</li><li id="src-F11">F11, page 1: &ldquo;Typical power consumption of 0.9 W&rdquo;</li><li id="src-F12">F12, page 1: &ldquo;Smart offices: meeting room and desk occupancy Building automation: occupancy-based lighting and HVAC control Hospitality: room occupancy for energy saving and housekeeping Retail: people counting and dwell zones Elderly care: presence monitoring without cameras&rdquo;</li><li id="src-F13">F13, page 1: &ldquo;AR60-EVK Evaluation kit: AR60-C sensor, USB-to-RS-485 adapter, 12 V power supply, and AR60 Studio PC software&rdquo;</li><li id="src-F15">F15, page 2: &ldquo;Frequency band 57 to 64 GHz FMCW&rdquo;</li><li id="src-F16">F16, page 2: &ldquo;Range resolution 3.75 cm At 4 GHz bandwidth&rdquo;</li><li id="src-F19">F19, page 2: &ldquo;Supply voltage 9 12 30 V DC&rdquo;</li><li id="src-F21">F21, page 2: &ldquo;RS-485 Modbus RTU, 9,600 to 115,200 baud, up to 32 devices per bus&rdquo;</li><li id="src-F23">F23, page 2: &ldquo;Digital output 1 open-drain presence output, maximum 30 V and 100 mA&rdquo;</li><li id="src-F24">F24, page 2: &ldquo;Operating temperature -20 to +60 °C&rdquo;</li><li id="src-F26">F26, page 2: &ldquo;The AR60 is designed for indoor use. It is not suitable for outdoor installation or for areas with condensation.&rdquo;</li><li id="src-F28">F28, page 3: &ldquo;People counting accuracy 95 % Up to 5 people in the zone, internal tests&rdquo;</li><li id="src-F30">F30, page 3: &ldquo;Presence detection latency &lt; 1 s Person entering the zone&rdquo;</li><li id="src-F31">F31, page 3: &ldquo;Absence confirmation time 30 s Default; configurable from 5 to 600 s&rdquo;</li><li id="src-F32">F32, page 3: &ldquo;AR60-C, ceiling 2.5 to 4 m Up to 6 × 6 m at 3 m height&rdquo;</li><li id="src-F33">F33, page 3: &ldquo;AR60-W, wall 1.5 to 2.2 m Up to 8 m in front of the sensor&rdquo;</li><li id="src-F34">F34, page 3: &ldquo;Do not mount the sensor behind metal or metallized glass. Plastic and plasterboard covers up to 10 mm thick are possible after testing.&rdquo;</li><li id="src-F35">F35, page 3: &ldquo;Rotating fans, moving curtains, and vibrating machines can cause false presence. Use exclusion zones to mask them.&rdquo;</li><li id="src-F36">F36, page 3: &ldquo;The sensor does not identify individuals.&rdquo;</li><li id="src-F38">F38, page 4: &ldquo;CE (Radio Equipment Directive 2014/53/EU) Compliant RoHS 2011/65/EU Compliant&rdquo;</li><li id="src-F39">F39, page 4: &ldquo;FCC Part 15 Certification pending; expected Q2 2027&rdquo;</li></ol></div></section>
+</body></html>

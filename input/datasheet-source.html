@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>AR60 Presence Radar Datasheet</title>
+<style>
+@page{size:A4;margin:16mm 16mm 18mm}
+body{font-family:Carlito,Calibri,Arial,sans-serif;font-size:10pt;line-height:1.38;color:#1b2430;margin:0}
+.pg{page-break-after:always;position:relative;min-height:255mm}
+.pg:last-child{page-break-after:auto}
+.top{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid #e2611b;padding-bottom:6px;margin-bottom:14px}
+.brand{font-weight:700;font-size:13pt;color:#0f2a44;letter-spacing:.02em}
+.brand span{color:#e2611b}
+.doc{font-size:8.5pt;color:#5b6773;text-align:right}
+h1{font-size:24pt;margin:0 0 2px;color:#0f2a44}
+.sub{font-size:13pt;color:#e2611b;margin:0 0 14px;font-weight:700}
+h2{font-size:12pt;color:#0f2a44;margin:16px 0 6px;border-bottom:1px solid #c9d1da;padding-bottom:2px}
+h3{font-size:10.5pt;margin:10px 0 4px;color:#0f2a44}
+p{margin:0 0 7px}
+ul{margin:0 0 8px;padding-left:16px}li{margin:0 0 3px}
+table{width:100%;border-collapse:collapse;margin:4px 0 10px;font-size:9.5pt}
+th{background:#0f2a44;color:#fff;text-align:left;padding:4px 6px;font-weight:700}
+td{border-bottom:1px solid #dde3ea;padding:3.5px 6px;vertical-align:top}
+tr:nth-child(even) td{background:#f4f6f9}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.note{font-size:8.5pt;color:#5b6773}
+.box{border:1px solid #c9d1da;background:#f7f9fb;padding:8px 10px;margin:6px 0 10px}
+.foot{position:absolute;bottom:-8mm;left:0;right:0;font-size:8pt;color:#5b6773;display:flex;justify-content:space-between;border-top:1px solid #c9d1da;padding-top:3px}
+.fig{border:1px dashed #9aa6b2;height:150px;display:flex;align-items:center;justify-content:center;color:#5b6773;font-size:9pt;margin:6px 0 10px}
+</style></head><body>
+
+<section class="pg">
+<div class="top"><div class="brand">ACME <span>SENSING</span></div><div class="doc">Datasheet DS-AR60 · Revision 1.2 · 14 September 2026<br>Fictional product created for a portfolio demo</div></div>
+<h1>AR60 Presence Radar</h1>
+<p class="sub">60 GHz mmWave sensor for presence detection and people counting</p>
+
+<h2>1. Overview</h2>
+<p>The AR60 is a ceiling- or wall-mounted radar sensor that detects people, including people who are sitting or standing still. It operates in the 57 to 64 GHz band and measures movement as small as breathing, so it reports a person as present even when a PIR sensor would time out.</p>
+<p>The sensor processes all radar data on board and outputs only presence state, people count, and target positions. It has no camera and creates no images, so it can be used in spaces where cameras are not acceptable, such as meeting rooms, hotel rooms, and washrooms.</p>
+
+<h2>2. Key features</h2>
+<ul>
+<li>Detects stationary people through micro-motion, including breathing</li>
+<li>Counts up to 8 people in a detection zone of up to 6 × 6 m</li>
+<li>Presence range up to 8 m for a moving person and up to 5 m for a stationary person</li>
+<li>Wide field of view: 120° azimuth and 80° elevation</li>
+<li>Up to 4 configurable detection zones and exclusion zones</li>
+<li>On-board processing; no image data leaves the sensor</li>
+<li>Interfaces: UART, RS-485 with Modbus RTU, and Bluetooth Low Energy 5.2</li>
+<li>Typical power consumption of 0.9 W</li>
+</ul>
+
+<h2>3. Applications</h2>
+<div class="cols"><ul>
+<li>Smart offices: meeting room and desk occupancy</li>
+<li>Building automation: occupancy-based lighting and HVAC control</li>
+<li>Hospitality: room occupancy for energy saving and housekeeping</li>
+</ul><ul>
+<li>Retail: people counting and dwell zones</li>
+<li>Elderly care: presence monitoring without cameras</li>
+</ul></div>
+
+<h2>4. Ordering information</h2>
+<table><tr><th>Part number</th><th>Description</th></tr>
+<tr><td>AR60-C</td><td>Ceiling-mount version, white enclosure, RS-485 and BLE</td></tr>
+<tr><td>AR60-W</td><td>Wall-mount version, white enclosure, RS-485 and BLE</td></tr>
+<tr><td>AR60-EVK</td><td>Evaluation kit: AR60-C sensor, USB-to-RS-485 adapter, 12 V power supply, and AR60 Studio PC software</td></tr>
+</table>
+<div class="foot"><span>Acme Sensing · AR60 Presence Radar</span><span>Page 1 of 4</span></div>
+</section>
+
+<section class="pg">
+<div class="top"><div class="brand">ACME <span>SENSING</span></div><div class="doc">DS-AR60 · Revision 1.2</div></div>
+<h2>5. RF characteristics</h2>
+<table><tr><th>Parameter</th><th>Value</th><th>Notes</th></tr>
+<tr><td>Frequency band</td><td>57 to 64 GHz</td><td>FMCW</td></tr>
+<tr><td>Maximum sweep bandwidth</td><td>4 GHz</td><td></td></tr>
+<tr><td>Range resolution</td><td>3.75 cm</td><td>At 4 GHz bandwidth</td></tr>
+<tr><td>Antenna configuration</td><td>2 Tx, 3 Rx</td><td>On-board patch antennas</td></tr>
+<tr><td>Field of view, azimuth</td><td>120° (±60°)</td><td>−6 dB beamwidth</td></tr>
+<tr><td>Field of view, elevation</td><td>80° (±40°)</td><td>−6 dB beamwidth</td></tr>
+<tr><td>Maximum transmit power</td><td>10 dBm EIRP</td><td></td></tr>
+<tr><td>Update rate</td><td>10 Hz</td><td>Configurable from 1 to 20 Hz</td></tr>
+</table>
+
+<h2>6. Electrical characteristics</h2>
+<table><tr><th>Parameter</th><th>Min</th><th>Typ</th><th>Max</th><th>Unit</th></tr>
+<tr><td>Supply voltage</td><td>9</td><td>12</td><td>30</td><td>V DC</td></tr>
+<tr><td>Power consumption, active</td><td></td><td>0.9</td><td>1.3</td><td>W</td></tr>
+<tr><td>Power consumption, low-power mode at 1 Hz</td><td></td><td>0.25</td><td></td><td>W</td></tr>
+<tr><td>Start-up time</td><td></td><td>3</td><td></td><td>s</td></tr>
+</table>
+
+<h2>7. Interfaces</h2>
+<table><tr><th>Interface</th><th>Details</th></tr>
+<tr><td>RS-485</td><td>Modbus RTU, 9,600 to 115,200 baud, up to 32 devices per bus</td></tr>
+<tr><td>UART</td><td>3.3 V logic level, for embedded integration</td></tr>
+<tr><td>Bluetooth Low Energy</td><td>Version 5.2, for configuration and firmware updates with AR60 Studio</td></tr>
+<tr><td>Digital output</td><td>1 open-drain presence output, maximum 30 V and 100 mA</td></tr>
+</table>
+
+<h2>8. Environmental characteristics</h2>
+<table><tr><th>Parameter</th><th>Value</th></tr>
+<tr><td>Operating temperature</td><td>−20 to +60 °C</td></tr>
+<tr><td>Storage temperature</td><td>−40 to +85 °C</td></tr>
+<tr><td>Relative humidity</td><td>10 to 90 %, non-condensing</td></tr>
+<tr><td>Ingress protection</td><td>IP54</td></tr>
+</table>
+<p class="note">The AR60 is designed for indoor use. It is not suitable for outdoor installation or for areas with condensation.</p>
+<div class="foot"><span>Acme Sensing · AR60 Presence Radar</span><span>Page 2 of 4</span></div>
+</section>
+
+<section class="pg">
+<div class="top"><div class="brand">ACME <span>SENSING</span></div><div class="doc">DS-AR60 · Revision 1.2</div></div>
+<h2>9. Detection performance</h2>
+<p>Values measured with the AR60-C at a mounting height of 3 m in an office environment. Performance depends on mounting, room layout, and furniture.</p>
+<table><tr><th>Function</th><th>Value</th><th>Conditions</th></tr>
+<tr><td>Presence range, moving person</td><td>Up to 8 m</td><td>Walking person</td></tr>
+<tr><td>Presence range, stationary person</td><td>Up to 5 m</td><td>Seated person, breathing only</td></tr>
+<tr><td>People counting</td><td>Up to 8 people</td><td>Within a 6 × 6 m zone</td></tr>
+<tr><td>People counting accuracy</td><td>95 %</td><td>Up to 5 people in the zone, internal tests</td></tr>
+<tr><td>Position accuracy</td><td>±15 cm</td><td>Moving target</td></tr>
+<tr><td>Presence detection latency</td><td>&lt; 1 s</td><td>Person entering the zone</td></tr>
+<tr><td>Absence confirmation time</td><td>30 s</td><td>Default; configurable from 5 to 600 s</td></tr>
+</table>
+
+<h2>10. Mounting</h2>
+<table><tr><th>Version</th><th>Mounting height</th><th>Coverage</th></tr>
+<tr><td>AR60-C, ceiling</td><td>2.5 to 4 m</td><td>Up to 6 × 6 m at 3 m height</td></tr>
+<tr><td>AR60-W, wall</td><td>1.5 to 2.2 m</td><td>Up to 8 m in front of the sensor</td></tr>
+</table>
+<div class="box"><b>Installation notes</b><ul>
+<li>Do not mount the sensor behind metal or metallized glass. Plastic and plasterboard covers up to 10 mm thick are possible after testing.</li>
+<li>Rotating fans, moving curtains, and vibrating machines can cause false presence. Use exclusion zones to mask them.</li>
+<li>The sensor does not identify individuals.</li>
+</ul></div>
+
+<h2>11. Output data</h2>
+<table><tr><th>Output</th><th>Description</th></tr>
+<tr><td>Presence state</td><td>Per zone: occupied or vacant</td></tr>
+<tr><td>People count</td><td>Per zone and total</td></tr>
+<tr><td>Target list</td><td>X/Y position and speed of each tracked person</td></tr>
+<tr><td>Diagnostics</td><td>Internal temperature, supply voltage, and error flags</td></tr>
+</table>
+<div class="foot"><span>Acme Sensing · AR60 Presence Radar</span><span>Page 3 of 4</span></div>
+</section>
+
+<section class="pg">
+<div class="top"><div class="brand">ACME <span>SENSING</span></div><div class="doc">DS-AR60 · Revision 1.2</div></div>
+<h2>12. Mechanical characteristics</h2>
+<table><tr><th>Parameter</th><th>Value</th></tr>
+<tr><td>Dimensions, AR60-C</td><td>Ø 90 × 24 mm</td></tr>
+<tr><td>Dimensions, AR60-W</td><td>80 × 80 × 28 mm</td></tr>
+<tr><td>Weight</td><td>85 g</td></tr>
+<tr><td>Enclosure material</td><td>PC/ABS, white (RAL 9003)</td></tr>
+<tr><td>Connection</td><td>5-pin pluggable screw terminal</td></tr>
+</table>
+<div class="fig">Figure 1: Dimension drawing (not included in demo datasheet)</div>
+
+<h2>13. Pin assignment</h2>
+<table><tr><th>Pin</th><th>Signal</th></tr>
+<tr><td>1</td><td>V+ (9 to 30 V DC)</td></tr><tr><td>2</td><td>GND</td></tr>
+<tr><td>3</td><td>RS-485 A</td></tr><tr><td>4</td><td>RS-485 B</td></tr>
+<tr><td>5</td><td>Presence output (open drain)</td></tr>
+</table>
+
+<h2>14. Compliance</h2>
+<table><tr><th>Standard</th><th>Status</th></tr>
+<tr><td>CE (Radio Equipment Directive 2014/53/EU)</td><td>Compliant</td></tr>
+<tr><td>RoHS 2011/65/EU</td><td>Compliant</td></tr>
+<tr><td>FCC Part 15</td><td>Certification pending; expected Q2 2027</td></tr>
+</table>
+
+<h2>15. Revision history</h2>
+<table><tr><th>Revision</th><th>Date</th><th>Changes</th></tr>
+<tr><td>1.0</td><td>3 March 2026</td><td>First release</td></tr>
+<tr><td>1.1</td><td>2 June 2026</td><td>Added AR60-W</td></tr>
+<tr><td>1.2</td><td>14 September 2026</td><td>Updated people counting accuracy and FCC status</td></tr>
+</table>
+<p class="note">Acme Sensing and the AR60 are fictional and were created for a portfolio demonstration. All specifications are invented. Any resemblance to real products is coincidental.</p>
+<div class="foot"><span>Acme Sensing · AR60 Presence Radar</span><span>Page 4 of 4</span></div>
+</section>
+</body></html>

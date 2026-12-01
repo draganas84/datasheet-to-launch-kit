@@ -1,0 +1,312 @@
+{
+  "source": "input/AR60-datasheet.pdf",
+  "document": "DS-AR60 Revision 1.2",
+  "facts": [
+    {
+      "id": "F01",
+      "page": 1,
+      "claim": "60 GHz mmWave sensor for presence detection and people counting",
+      "value": "60 GHz",
+      "quote": "60 GHz mmWave sensor for presence detection and people counting"
+    },
+    {
+      "id": "F02",
+      "page": 1,
+      "claim": "Detects people who are sitting or standing still",
+      "value": "",
+      "quote": "detects people, including people who are sitting or standing still"
+    },
+    {
+      "id": "F03",
+      "page": 1,
+      "claim": "Measures movement as small as breathing, so it reports presence when a PIR sensor would time out",
+      "value": "",
+      "quote": "measures movement as small as breathing, so it reports a person as present even when a PIR sensor would time out"
+    },
+    {
+      "id": "F04",
+      "page": 1,
+      "claim": "Processes all radar data on board; outputs only presence, count, and positions",
+      "value": "",
+      "quote": "processes all radar data on board and outputs only presence state, people count, and target positions"
+    },
+    {
+      "id": "F05",
+      "page": 1,
+      "claim": "No camera, no images; usable where cameras are not acceptable",
+      "value": "",
+      "quote": "It has no camera and creates no images, so it can be used in spaces where cameras are not acceptable, such as meeting rooms, hotel rooms, and washrooms"
+    },
+    {
+      "id": "F06",
+      "page": 1,
+      "claim": "Counts up to 8 people in a zone up to 6 x 6 m",
+      "value": "8 people; 6 × 6 m",
+      "quote": "Counts up to 8 people in a detection zone of up to 6 × 6 m"
+    },
+    {
+      "id": "F07",
+      "page": 1,
+      "claim": "Presence range up to 8 m moving, up to 5 m stationary",
+      "value": "8 m; 5 m",
+      "quote": "Presence range up to 8 m for a moving person and up to 5 m for a stationary person"
+    },
+    {
+      "id": "F08",
+      "page": 1,
+      "claim": "Field of view 120° azimuth, 80° elevation",
+      "value": "120°; 80°",
+      "quote": "Wide field of view: 120° azimuth and 80° elevation"
+    },
+    {
+      "id": "F09",
+      "page": 1,
+      "claim": "Up to 4 configurable detection and exclusion zones",
+      "value": "4",
+      "quote": "Up to 4 configurable detection zones and exclusion zones"
+    },
+    {
+      "id": "F10",
+      "page": 1,
+      "claim": "Interfaces: UART, RS-485 Modbus RTU, BLE 5.2",
+      "value": "5.2",
+      "quote": "Interfaces: UART, RS-485 with Modbus RTU, and Bluetooth Low Energy 5.2"
+    },
+    {
+      "id": "F11",
+      "page": 1,
+      "claim": "Typical power consumption 0.9 W",
+      "value": "0.9 W",
+      "quote": "Typical power consumption of 0.9 W",
+      "requires_qualifier": [
+        "typical"
+      ]
+    },
+    {
+      "id": "F12",
+      "page": 1,
+      "claim": "Applications: offices, building automation, hospitality, retail, elderly care",
+      "value": "",
+      "quote": "Smart offices: meeting room and desk occupancy Building automation: occupancy-based lighting and HVAC control Hospitality: room occupancy for energy saving and housekeeping Retail: people counting and dwell zones Elderly care: presence monitoring without cameras"
+    },
+    {
+      "id": "F13",
+      "page": 1,
+      "claim": "Evaluation kit AR60-EVK contents",
+      "value": "12 V",
+      "quote": "AR60-EVK Evaluation kit: AR60-C sensor, USB-to-RS-485 adapter, 12 V power supply, and AR60 Studio PC software"
+    },
+    {
+      "id": "F14",
+      "page": 1,
+      "claim": "Ceiling and wall versions",
+      "value": "",
+      "quote": "AR60-C Ceiling-mount version, white enclosure, RS-485 and BLE AR60-W Wall-mount version"
+    },
+    {
+      "id": "F15",
+      "page": 2,
+      "claim": "Frequency band 57 to 64 GHz, FMCW",
+      "value": "57 to 64 GHz",
+      "quote": "Frequency band 57 to 64 GHz FMCW"
+    },
+    {
+      "id": "F16",
+      "page": 2,
+      "claim": "Range resolution 3.75 cm at 4 GHz bandwidth",
+      "value": "3.75 cm; 4 GHz",
+      "quote": "Range resolution 3.75 cm At 4 GHz bandwidth"
+    },
+    {
+      "id": "F17",
+      "page": 2,
+      "claim": "2 Tx, 3 Rx on-board antennas",
+      "value": "2 Tx; 3 Rx",
+      "quote": "Antenna configuration 2 Tx, 3 Rx On-board patch antennas"
+    },
+    {
+      "id": "F18",
+      "page": 2,
+      "claim": "Update rate 10 Hz, configurable 1 to 20 Hz",
+      "value": "10 Hz; 1 to 20 Hz",
+      "quote": "Update rate 10 Hz Configurable from 1 to 20 Hz"
+    },
+    {
+      "id": "F19",
+      "page": 2,
+      "claim": "Supply voltage 9 to 30 V DC, typical 12 V",
+      "value": "9; 12; 30 V DC",
+      "quote": "Supply voltage 9 12 30 V DC"
+    },
+    {
+      "id": "F20",
+      "page": 2,
+      "claim": "Power: 0.9 W typical active, 1.3 W max, 0.25 W low-power mode at 1 Hz",
+      "value": "0.9 W; 1.3 W; 0.25 W; 1 Hz",
+      "quote": "Power consumption, active 0.9 1.3 W Power consumption, low-power mode at 1 Hz 0.25 W"
+    },
+    {
+      "id": "F21",
+      "page": 2,
+      "claim": "RS-485 Modbus RTU, up to 32 devices per bus",
+      "value": "9,600 to 115,200 baud; 32 devices",
+      "quote": "RS-485 Modbus RTU, 9,600 to 115,200 baud, up to 32 devices per bus"
+    },
+    {
+      "id": "F22",
+      "page": 2,
+      "claim": "BLE 5.2 for configuration and firmware updates",
+      "value": "5.2",
+      "quote": "Bluetooth Low Energy Version 5.2, for configuration and firmware updates with AR60 Studio"
+    },
+    {
+      "id": "F23",
+      "page": 2,
+      "claim": "1 open-drain presence output, max 30 V, 100 mA",
+      "value": "1; 30 V; 100 mA",
+      "quote": "Digital output 1 open-drain presence output, maximum 30 V and 100 mA"
+    },
+    {
+      "id": "F24",
+      "page": 2,
+      "claim": "Operating temperature -20 to +60 °C",
+      "value": "-20 to +60 °C",
+      "quote": "Operating temperature -20 to +60 °C"
+    },
+    {
+      "id": "F25",
+      "page": 2,
+      "claim": "IP54",
+      "value": "IP54",
+      "quote": "Ingress protection IP54"
+    },
+    {
+      "id": "F26",
+      "page": 2,
+      "claim": "Indoor use only; not for outdoor or condensation",
+      "value": "",
+      "quote": "The AR60 is designed for indoor use. It is not suitable for outdoor installation or for areas with condensation."
+    },
+    {
+      "id": "F27",
+      "page": 3,
+      "claim": "Performance measured at 3 m mounting height in an office; depends on mounting and room",
+      "value": "3 m",
+      "quote": "Values measured with the AR60-C at a mounting height of 3 m in an office environment. Performance depends on mounting, room layout, and furniture."
+    },
+    {
+      "id": "F28",
+      "page": 3,
+      "claim": "People counting accuracy 95 % with up to 5 people, internal tests",
+      "value": "95 %; 5 people",
+      "quote": "People counting accuracy 95 % Up to 5 people in the zone, internal tests",
+      "requires_qualifier": [
+        "internal test",
+        "up to 5 people"
+      ]
+    },
+    {
+      "id": "F29",
+      "page": 3,
+      "claim": "Position accuracy ±15 cm, moving target",
+      "value": "±15 cm",
+      "quote": "Position accuracy ±15 cm Moving target",
+      "requires_qualifier": [
+        "moving"
+      ]
+    },
+    {
+      "id": "F30",
+      "page": 3,
+      "claim": "Presence detection latency under 1 s",
+      "value": "< 1 s",
+      "quote": "Presence detection latency < 1 s Person entering the zone"
+    },
+    {
+      "id": "F31",
+      "page": 3,
+      "claim": "Absence confirmation 30 s default, configurable 5 to 600 s",
+      "value": "30 s; 5 to 600 s",
+      "quote": "Absence confirmation time 30 s Default; configurable from 5 to 600 s"
+    },
+    {
+      "id": "F32",
+      "page": 3,
+      "claim": "Ceiling mount 2.5 to 4 m, covers up to 6 x 6 m at 3 m",
+      "value": "2.5 to 4 m; 6 × 6 m; 3 m",
+      "quote": "AR60-C, ceiling 2.5 to 4 m Up to 6 × 6 m at 3 m height"
+    },
+    {
+      "id": "F33",
+      "page": 3,
+      "claim": "Wall mount 1.5 to 2.2 m, up to 8 m in front",
+      "value": "1.5 to 2.2 m; 8 m",
+      "quote": "AR60-W, wall 1.5 to 2.2 m Up to 8 m in front of the sensor"
+    },
+    {
+      "id": "F34",
+      "page": 3,
+      "claim": "Covers up to 10 mm plastic/plasterboard possible after testing; not behind metal",
+      "value": "10 mm",
+      "quote": "Do not mount the sensor behind metal or metallized glass. Plastic and plasterboard covers up to 10 mm thick are possible after testing.",
+      "requires_qualifier": [
+        "after testing",
+        "test"
+      ]
+    },
+    {
+      "id": "F35",
+      "page": 3,
+      "claim": "Fans, curtains, machines can cause false presence; use exclusion zones",
+      "value": "",
+      "quote": "Rotating fans, moving curtains, and vibrating machines can cause false presence. Use exclusion zones to mask them."
+    },
+    {
+      "id": "F36",
+      "page": 3,
+      "claim": "Does not identify individuals",
+      "value": "",
+      "quote": "The sensor does not identify individuals."
+    },
+    {
+      "id": "F37",
+      "page": 3,
+      "claim": "Outputs per-zone presence, counts, X/Y position and speed",
+      "value": "",
+      "quote": "Target list X/Y position and speed of each tracked person"
+    },
+    {
+      "id": "F38",
+      "page": 4,
+      "claim": "CE (RED) and RoHS compliant",
+      "value": "2014/53/EU; 2011/65/EU",
+      "quote": "CE (Radio Equipment Directive 2014/53/EU) Compliant RoHS 2011/65/EU Compliant"
+    },
+    {
+      "id": "F39",
+      "page": 4,
+      "claim": "FCC Part 15 certification pending, expected Q2 2027",
+      "value": "Q2 2027",
+      "quote": "FCC Part 15 Certification pending; expected Q2 2027",
+      "requires_qualifier": [
+        "pending",
+        "expected"
+      ],
+      "status": "pending",
+      "forbidden_patterns": [
+        "FCC[- ]?(certified|approved|compliant)",
+        "(certified|approved) (by|for|under) (the )?FCC",
+        "\\bFCC\\b(?![^.]*\\b(pending|expected)\\b)",
+        "\\b(certified|approved|cleared)\\b[^.]*\\b(US|USA|United States|North America)\\b",
+        "\\b(US|USA|United States|North America)\\b[^.]*\\b(certified|approved|cleared)\\b"
+      ]
+    },
+    {
+      "id": "F40",
+      "page": 4,
+      "claim": "Dimensions: ceiling Ø 90 x 24 mm, wall 80 x 80 x 28 mm; 85 g",
+      "value": "Ø 90 × 24 mm; 80 × 80 × 28 mm; 85 g",
+      "quote": "Dimensions, AR60-C Ø 90 × 24 mm Dimensions, AR60-W 80 × 80 × 28 mm Weight 85 g"
+    }
+  ]
+}
